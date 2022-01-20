@@ -3,5 +3,7 @@ GameMonetize.com is a platform where webgame developers can upload their html5 w
 
 Sources:
 https://www.html5gamedevs.com/topic/47840-gamedistribution-aka-azerion-foul-play-against-gamemonetize/
+
 https://www.html5gamedevs.com/topic/40668-be-careful-with-gamedistribution/
+
 https://gamemonetize.com/faq
